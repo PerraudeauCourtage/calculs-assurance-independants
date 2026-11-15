@@ -1,0 +1,10 @@
+{
+  "name": "calculs-assurance-independants",
+  "version": "1.0.0",
+  "description": "Formules ouvertes : déduction Madelin 2026 et indemnités d'arrêt de travail des indépendants par caisse.",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "homepage": "https://perraudeau-courtage.fr/",
+  "engines": { "node": ">=18" }
+}

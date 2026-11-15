@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculs d'assurance pour indépendants : déduction Madelin 2026 et arrêt de travail | Perraudeau Courtage</title>
+<meta name="description" content="Formules ouvertes de la déduction Madelin 2026 et des indemnités d'arrêt de travail des indépendants par caisse, avec sources officielles et tests.">
+<link rel="canonical" href="https://perraudeau-courtage.github.io/calculs-assurance-independants/">
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:46rem;margin:0 auto;padding:1.5rem;color:#1b1f24}
+table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid #d0d7de;padding:.4rem .6rem;text-align:left;vertical-align:top}
+pre,code{background:#f3f4f6;border-radius:4px}pre{padding:.8rem;overflow:auto}code{padding:.1rem .3rem}a{color:#0b5cad}
+header{border-bottom:1px solid #d0d7de;margin-bottom:1rem;padding-bottom:.5rem}</style></head>
+<body><header><a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a> · <a href="https://github.com/perraudeau-courtage/calculs-assurance-independants">code source</a></header>
+<main><h1>Calculs d&#39;assurance pour indépendants</h1>
+<p>Les formules de deux simulateurs de <a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a>, publiées en clair pour que chacun puisse les vérifier : la <strong>déduction Madelin 2026</strong> et les <strong>indemnités d&#39;arrêt de travail des indépendants, par caisse</strong>.</p>
+<p>Mis à jour le 15 novembre 2026 · paramètres 2026 · JavaScript sans dépendance · licence MIT.</p>
+<ul>
+<li>Simulateur Madelin : <a href="https://perraudeau-courtage.fr/simulateur-deduction-madelin/">https://perraudeau-courtage.fr/simulateur-deduction-madelin/</a></li>
+<li>Simulateur d&#39;arrêt de travail : <a href="https://perraudeau-courtage.fr/simulateur-arret-de-travail/">https://perraudeau-courtage.fr/simulateur-arret-de-travail/</a></li>
+<li>Version lisible en ligne : <a href="https://perraudeau-courtage.github.io/calculs-assurance-independants/">https://perraudeau-courtage.github.io/calculs-assurance-independants/</a></li>
+</ul>
+<p>Les fonctions donnent les mêmes résultats que les simulateurs du site : les tests comparent plus de 250 cas fictifs avec le calcul du site.</p>
+<h2>Installation</h2>
+<pre><code class="language-js">const { deductionMadelin, indemnitesArret } = require(&#39;./index.js&#39;); // Node 18 ou plus
+</code></pre>
+<p>Test : <code>npm test</code>.</p>
+<h2>1. Déduction Madelin</h2>
+<p><strong>Règle</strong> (article 154 bis du Code général des impôts). Un travailleur non salarié imposé au réel déduit de son bénéfice ses cotisations de prévoyance et de complémentaire santé, dans cette limite :</p>
+<pre><code>plafond = 3,75 % × bénéfice imposable + 7 % × PASS
+plafond ≤ 3 % × 8 × PASS
+</code></pre>
+<p>Le bénéfice est celui d&#39;avant déduction de ces cotisations. Le PASS (plafond annuel de la Sécurité sociale) vaut <strong>48 060 € en 2026</strong> (<a href="https://www.legifrance.gouv.fr/">arrêté du 22 décembre 2025</a>). Le plafond maximal est donc 3 % × 8 × 48 060 = <strong>11 534 €</strong>, atteint à partir d&#39;environ 217 000 € de bénéfice.</p>
+<p><strong>L&#39;économie d&#39;impôt</strong> affichée est le montant déduit multiplié par la tranche marginale d&#39;imposition (0, 11, 30, 41 ou 45 %). Elle ne compte que l&#39;impôt sur le revenu, pas les prélèvements sociaux.</p>
+<pre><code class="language-js">deductionMadelin({ benefice: 60000, cotisationsSante: 1500, cotisationsPrevoyance: 1200, tmi: 30 });
+// { plafond: 5614.2, deduit: 2700, economieImpot: 810, margeRestante: 2914.2, depassement: 0 }
+</code></pre>
+<p><strong>Limites.</strong> Ne concerne ni les micro-entrepreneurs (abattement forfaitaire) ni les présidents de SAS (assimilés salariés). La retraite (PER) et la perte d&#39;emploi ont des plafonds distincts. Le contrat doit être responsable, à jour des cotisations sociales, et respecter les conditions de garanties du texte.</p>
+<h2>2. Indemnités d&#39;arrêt de travail des indépendants</h2>
+<p>Calcule ce que verse le régime obligatoire pendant <strong>un an d&#39;arrêt maladie</strong>, mois par mois, et l&#39;écart avec le revenu habituel. Montants <strong>bruts</strong>, par jour d&#39;arrêt (jour 1 = premier jour).</p>
+<table>
+<thead>
+<tr>
+<th>Statut</th>
+<th>Indemnité</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Artisan, commerçant, gérant majoritaire (<code>tns</code>)</td>
+<td>Du 4e jour : revenu annuel moyen ÷ 730, entre 26,33 et 65,84 €/jour</td>
+</tr>
+<tr>
+<td>Micro-entrepreneur (<code>micro</code>)</td>
+<td>Du 4e jour : revenu ÷ 730, entre 6,27 et 65,84 €/jour ; rien sous 4 582,03 € de revenu. Revenu = chiffre d&#39;affaires après abattement (71 % vente, 50 % services, 34 % libéral). Micro libéral relevant de la CIPAV : barème des libéraux, 90 jours</td>
+</tr>
+<tr>
+<td>Profession libérale (<code>liberal</code>)</td>
+<td>Du 4e au 90e jour : revenu ÷ 730, entre 26,33 et 197,51 €/jour (Sécurité sociale) ; à partir du 91e jour : forfait de la caisse (tableau ci-dessous)</td>
+</tr>
+<tr>
+<td>Conjoint collaborateur (<code>conjoint</code>)</td>
+<td>26,33 €/jour dès le 4e jour</td>
+</tr>
+<tr>
+<td>Exploitant agricole (<code>agricole</code>)</td>
+<td>26 €/jour du 4e au 28e jour, puis 34,66 € (Amexa, 1er avril 2026)</td>
+</tr>
+</tbody></table>
+<p><strong>Indemnité journalière de la caisse à partir du 91e jour</strong> (professions libérales) :</p>
+<table>
+<thead>
+<tr>
+<th>Caisse (<code>caisse</code>)</th>
+<th>€/jour</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>carpimko</code> infirmiers, kinésithérapeutes, orthophonistes…</td>
+<td>55,44</td>
+</tr>
+<tr>
+<td><code>carcdsf_dent</code> chirurgiens-dentistes</td>
+<td>113,22</td>
+</tr>
+<tr>
+<td><code>carcdsf_sf</code> sages-femmes</td>
+<td>49,70</td>
+</tr>
+<tr>
+<td><code>cavec</code> experts-comptables</td>
+<td>130</td>
+</tr>
+<tr>
+<td><code>cnbf</code> avocats</td>
+<td>90</td>
+</tr>
+<tr>
+<td><code>carmf</code> médecins</td>
+<td>65,84 si revenu &lt; 48 060 € ; 197,51 si &gt; 144 180 € ; sinon revenu ÷ 730 ; moitié après 70 ans</td>
+</tr>
+<tr>
+<td><code>cipav</code>, <code>cavp</code>, <code>carpv</code>, <code>cprn</code>, <code>cavom</code>, <code>cavamac</code></td>
+<td>0 : aucune indemnité de la caisse après 90 jours</td>
+</tr>
+<tr>
+<td><code>ssi</code> autre profession libérale</td>
+<td>barème SSI (26,33 à 65,84 €/jour)</td>
+</tr>
+</tbody></table>
+<p>Pour les avocats, les 90 premiers jours relèvent du contrat collectif du barreau, variable : ils ne sont pas comptés.</p>
+<pre><code class="language-js">indemnitesArret({ statut: &#39;tns&#39;, revenu: 36000 });
+// revenu habituel 3 000 €/mois ; versé : 1 350 € le 1er mois, 1 500 € ensuite ; perte sur un an : 18 150 €
+
+indemnitesArret({ statut: &#39;liberal&#39;, caisse: &#39;carpimko&#39;, revenu: 45000 });
+// 1 688 € le 1er mois, 1 875 € les mois 2 et 3, 1 686 € du 4e au 12e mois ; perte sur un an : 24 390 €
+
+indemnitesArret({ statut: &#39;micro&#39;, revenu: 30000, activite: &#39;services&#39; }); // revenu = chiffre d&#39;affaires
+</code></pre>
+<p><strong>Limites.</strong> Indemnités versées après 12 mois d&#39;affiliation, calculées sur la moyenne des revenus des trois dernières années (ce code prend le revenu moyen en entrée). Une prévoyance individuelle ou le contrat d&#39;un barreau peut compléter. Les salariés et fonctionnaires ne sont pas traités ici. Calcul indicatif, qui ne remplace pas le calcul de l&#39;organisme.</p>
+<h2>Sources des paramètres</h2>
+<ul>
+<li>PASS 2026 : arrêté du 22 décembre 2025 (Légifrance).</li>
+<li>Indemnités journalières des indépendants, plafonds 2026 (26,33 / 65,84 / 197,51 €) : <a href="https://www.ameli.fr/">ameli.fr</a>.</li>
+<li>Caisses : sites de la <a href="https://www.carmf.fr/">CARMF</a>, <a href="https://www.carpimko.com/">CARPIMKO</a>, <a href="https://www.carcdsf.fr/">CARCDSF</a>, <a href="https://www.cavec.fr/">CAVEC</a>, <a href="https://www.cnbf.fr/">CNBF</a> (barème 2026) ; pour la CIPAV, la CAVP, la CARPV, la CPRN, la CAVOM et la CAVAMAC, aucune indemnité de la caisse après 90 jours d&#39;après les sources disponibles.</li>
+<li>Agricoles : MSA (Amexa), au 1er avril 2026.</li>
+<li>Fiches des régimes obligatoires des travailleurs non salariés 2026, vérifiées en octobre 2026.</li>
+</ul>
+<p>Tous les paramètres sont dans <a href="src/parametres.js"><code>src/parametres.js</code></a>, avec leur source.</p>
+<h2>Mise à jour annuelle</h2>
+<p>Chaque janvier : nouveau PASS (<code>PASS</code>), nouveaux planchers et plafonds d&#39;indemnités (<code>arret</code>), forfaits des caisses (<code>caisses</code>) et date <code>miseAJour</code>. Puis relancer les tests : ils comparent avec les simulateurs du site, qui doivent être mis à jour en même temps.</p>
+<h2>Contact</h2>
+<p><a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a>, courtage en assurance (ORIAS : voir le site). Une erreur ou une caisse manquante : ouvrez une <em>issue</em> sur ce dépôt.</p>
+</main>
+<footer><p><a href="https://perraudeau-courtage.fr/">perraudeau-courtage.fr</a> · licence MIT</p></footer></body></html>

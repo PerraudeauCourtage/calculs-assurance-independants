@@ -1,0 +1,3866 @@
+{
+    "madelin": [
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 3364,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 3364,
+                "economieImpot": 1009,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 0,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3364,
+                "deduit": 3364,
+                "economieImpot": 1379,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3552
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3552
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 3552
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 852
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 852
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 852
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 3552,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 3552,
+                "economieImpot": 1066,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 5000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 3552,
+                "deduit": 3552,
+                "economieImpot": 1456,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 4114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 4114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 4114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 1414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 1414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 1414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 4114,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 4114,
+                "economieImpot": 1234,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 20000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 4114,
+                "deduit": 4114,
+                "economieImpot": 1687,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 5166
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 5166
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 5166
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 2466
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 2466
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 2466
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 5166,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 5166,
+                "economieImpot": 1550,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 48060,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 5166,
+                "deduit": 5166,
+                "economieImpot": 2118,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 6364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 6364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 6364
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 3664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 3664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 3664
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 6364,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 6364,
+                "economieImpot": 1909,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 80000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 6364,
+                "deduit": 6364,
+                "economieImpot": 2609,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 7114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 7114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 7114
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 4414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 4414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 4414
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 7114,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 7114,
+                "economieImpot": 2134,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 100000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 7114,
+                "deduit": 7114,
+                "economieImpot": 2917,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 8989
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 8989
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 8989
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 6289
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 6289
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 6289
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 8989,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 8989,
+                "economieImpot": 2697,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 150000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 8989,
+                "deduit": 8989,
+                "economieImpot": 3686,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 11534
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 11534
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 0,
+                "cotisationsPrevoyance": 0,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 0,
+                "economieImpot": 0,
+                "margeRestante": 11534
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 2700,
+                "economieImpot": 0,
+                "margeRestante": 8834
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 2700,
+                "economieImpot": 810,
+                "margeRestante": 8834
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 1500,
+                "cotisationsPrevoyance": 1200,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 2700,
+                "economieImpot": 1107,
+                "margeRestante": 8834
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 0
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 11534,
+                "economieImpot": 0,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 30
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 11534,
+                "economieImpot": 3460,
+                "margeRestante": 0
+            }
+        },
+        {
+            "entree": {
+                "benefice": 400000,
+                "cotisationsSante": 9000,
+                "cotisationsPrevoyance": 4000,
+                "tmi": 41
+            },
+            "attendu": {
+                "plafond": 11534,
+                "deduit": 11534,
+                "economieImpot": 4729,
+                "margeRestante": 0
+            }
+        }
+    ],
+    "arret": [
+        {
+            "entree": {
+                "statut": "tns",
+                "revenu": 12000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 2470
+            }
+        },
+        {
+            "entree": {
+                "statut": "conjoint",
+                "revenu": 12000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 2470
+            }
+        },
+        {
+            "entree": {
+                "statut": "agricole",
+                "revenu": 12000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    729,
+                    1054,
+                    1054
+                ],
+                "percuSurUnAn": 12330,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    2003
+                ],
+                "percuSurUnAn": 20400,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    1001
+                ],
+                "percuSurUnAn": 11340,
+                "perteSurUnAn": 660
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    1686
+                ],
+                "percuSurUnAn": 17540,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    1686
+                ],
+                "percuSurUnAn": 17540,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    3444
+                ],
+                "percuSurUnAn": 33430,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    3444
+                ],
+                "percuSurUnAn": 33430,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    1512
+                ],
+                "percuSurUnAn": 15960,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    1512
+                ],
+                "percuSurUnAn": 15960,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    3954
+                ],
+                "percuSurUnAn": 38040,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    3954
+                ],
+                "percuSurUnAn": 38040,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    0
+                ],
+                "percuSurUnAn": 2290,
+                "perteSurUnAn": 9710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 12000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 2470
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 12000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 2470
+            }
+        },
+        {
+            "entree": {
+                "statut": "tns",
+                "revenu": 30000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1250
+                ],
+                "percuSurUnAn": 14880,
+                "perteSurUnAn": 15120
+            }
+        },
+        {
+            "entree": {
+                "statut": "conjoint",
+                "revenu": 30000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 20470
+            }
+        },
+        {
+            "entree": {
+                "statut": "agricole",
+                "revenu": 30000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    729,
+                    1054,
+                    1054
+                ],
+                "percuSurUnAn": 12330,
+                "perteSurUnAn": 17670
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    2003
+                ],
+                "percuSurUnAn": 21680,
+                "perteSurUnAn": 8320
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1001
+                ],
+                "percuSurUnAn": 12630,
+                "perteSurUnAn": 17370
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1686
+                ],
+                "percuSurUnAn": 18820,
+                "perteSurUnAn": 11180
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1686
+                ],
+                "percuSurUnAn": 18820,
+                "perteSurUnAn": 11180
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    3444
+                ],
+                "percuSurUnAn": 34710,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    3444
+                ],
+                "percuSurUnAn": 34710,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1512
+                ],
+                "percuSurUnAn": 17240,
+                "perteSurUnAn": 12760
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1512
+                ],
+                "percuSurUnAn": 17240,
+                "perteSurUnAn": 12760
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    3954
+                ],
+                "percuSurUnAn": 39330,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    3954
+                ],
+                "percuSurUnAn": 39330,
+                "perteSurUnAn": 0
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 5250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 5250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    0
+                ],
+                "percuSurUnAn": 3580,
+                "perteSurUnAn": 26420
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 30000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1250
+                ],
+                "percuSurUnAn": 14880,
+                "perteSurUnAn": 15120
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 30000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2500,
+                "periodes": [
+                    1125,
+                    1250,
+                    1250
+                ],
+                "percuSurUnAn": 14880,
+                "perteSurUnAn": 15120
+            }
+        },
+        {
+            "entree": {
+                "statut": "tns",
+                "revenu": 60000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 36170
+            }
+        },
+        {
+            "entree": {
+                "statut": "conjoint",
+                "revenu": 60000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 50470
+            }
+        },
+        {
+            "entree": {
+                "statut": "agricole",
+                "revenu": 60000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    729,
+                    1054,
+                    1054
+                ],
+                "percuSurUnAn": 12330,
+                "perteSurUnAn": 47670
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    2500
+                ],
+                "percuSurUnAn": 29750,
+                "perteSurUnAn": 30250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    1250
+                ],
+                "percuSurUnAn": 18450,
+                "perteSurUnAn": 41550
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    1686
+                ],
+                "percuSurUnAn": 22400,
+                "perteSurUnAn": 37600
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    1686
+                ],
+                "percuSurUnAn": 22400,
+                "perteSurUnAn": 37600
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    3444
+                ],
+                "percuSurUnAn": 38290,
+                "perteSurUnAn": 21710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    3444
+                ],
+                "percuSurUnAn": 38290,
+                "perteSurUnAn": 21710
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    1512
+                ],
+                "percuSurUnAn": 20820,
+                "perteSurUnAn": 39180
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    1512
+                ],
+                "percuSurUnAn": 20820,
+                "perteSurUnAn": 39180
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    3954
+                ],
+                "percuSurUnAn": 42900,
+                "perteSurUnAn": 17100
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    3954
+                ],
+                "percuSurUnAn": 42900,
+                "perteSurUnAn": 17100
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 35250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 35250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    2250,
+                    2500,
+                    0
+                ],
+                "percuSurUnAn": 7150,
+                "perteSurUnAn": 52850
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 60000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 36170
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 60000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 36170
+            }
+        },
+        {
+            "entree": {
+                "statut": "tns",
+                "revenu": 120000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 96170
+            }
+        },
+        {
+            "entree": {
+                "statut": "conjoint",
+                "revenu": 120000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 110470
+            }
+        },
+        {
+            "entree": {
+                "statut": "agricole",
+                "revenu": 120000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    729,
+                    1054,
+                    1054
+                ],
+                "percuSurUnAn": 12330,
+                "perteSurUnAn": 107670
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    5000
+                ],
+                "percuSurUnAn": 59510,
+                "perteSurUnAn": 60490
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    2500
+                ],
+                "percuSurUnAn": 36900,
+                "perteSurUnAn": 83100
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    1686
+                ],
+                "percuSurUnAn": 29550,
+                "perteSurUnAn": 90450
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    1686
+                ],
+                "percuSurUnAn": 29550,
+                "perteSurUnAn": 90450
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    3444
+                ],
+                "percuSurUnAn": 45440,
+                "perteSurUnAn": 74560
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    3444
+                ],
+                "percuSurUnAn": 45440,
+                "perteSurUnAn": 74560
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    1512
+                ],
+                "percuSurUnAn": 27970,
+                "perteSurUnAn": 92030
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    1512
+                ],
+                "percuSurUnAn": 27970,
+                "perteSurUnAn": 92030
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    3954
+                ],
+                "percuSurUnAn": 50050,
+                "perteSurUnAn": 69950
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    3954
+                ],
+                "percuSurUnAn": 50050,
+                "perteSurUnAn": 69950
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 95250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 95250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    4500,
+                    5000,
+                    0
+                ],
+                "percuSurUnAn": 14300,
+                "perteSurUnAn": 105700
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 120000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 96170
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 120000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 10000,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 96170
+            }
+        },
+        {
+            "entree": {
+                "statut": "tns",
+                "revenu": 250000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 226170
+            }
+        },
+        {
+            "entree": {
+                "statut": "conjoint",
+                "revenu": 250000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    721,
+                    801,
+                    801
+                ],
+                "percuSurUnAn": 9530,
+                "perteSurUnAn": 240470
+            }
+        },
+        {
+            "entree": {
+                "statut": "agricole",
+                "revenu": 250000
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    729,
+                    1054,
+                    1054
+                ],
+                "percuSurUnAn": 12330,
+                "perteSurUnAn": 237670
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cipav",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    6008
+                ],
+                "percuSurUnAn": 71500,
+                "perteSurUnAn": 178500
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carmf",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    3004
+                ],
+                "percuSurUnAn": 44340,
+                "perteSurUnAn": 205660
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    1686
+                ],
+                "percuSurUnAn": 32430,
+                "perteSurUnAn": 217570
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpimko",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    1686
+                ],
+                "percuSurUnAn": 32430,
+                "perteSurUnAn": 217570
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    3444
+                ],
+                "percuSurUnAn": 48320,
+                "perteSurUnAn": 201680
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_dent",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    3444
+                ],
+                "percuSurUnAn": 48320,
+                "perteSurUnAn": 201680
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    1512
+                ],
+                "percuSurUnAn": 30850,
+                "perteSurUnAn": 219150
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carcdsf_sf",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    1512
+                ],
+                "percuSurUnAn": 30850,
+                "perteSurUnAn": 219150
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    3954
+                ],
+                "percuSurUnAn": 52930,
+                "perteSurUnAn": 197070
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavec",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    3954
+                ],
+                "percuSurUnAn": 52930,
+                "perteSurUnAn": 197070
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavp",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "carpv",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 225250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cnbf",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    0,
+                    0,
+                    2738
+                ],
+                "percuSurUnAn": 24750,
+                "perteSurUnAn": 225250
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cprn",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavom",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "cavamac",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    5407,
+                    6008,
+                    0
+                ],
+                "percuSurUnAn": 17180,
+                "perteSurUnAn": 232820
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 250000,
+                "age": 40
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 226170
+            }
+        },
+        {
+            "entree": {
+                "statut": "liberal",
+                "caisse": "ssi",
+                "revenu": 250000,
+                "age": 72
+            },
+            "attendu": {
+                "revenuHabituelParMois": 20833,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 226170
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 5000,
+                "activite": "vente"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 121,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 1450
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 5000,
+                "activite": "services"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 208,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 2500
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 5000,
+                "activite": "liberal"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 275,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 3300
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 5000,
+                "activite": "liberal_cipav"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 275,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 3300
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 9000,
+                "activite": "vente"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 218,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 2610
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 9000,
+                "activite": "services"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 375,
+                "periodes": [
+                    0,
+                    0,
+                    0
+                ],
+                "percuSurUnAn": 0,
+                "perteSurUnAn": 4500
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 9000,
+                "activite": "liberal"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 495,
+                "periodes": [
+                    223,
+                    248,
+                    248
+                ],
+                "percuSurUnAn": 2950,
+                "perteSurUnAn": 2990
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 9000,
+                "activite": "liberal_cipav"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 495,
+                "periodes": [
+                    223,
+                    248,
+                    0
+                ],
+                "percuSurUnAn": 710,
+                "perteSurUnAn": 5230
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 40000,
+                "activite": "vente"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 967,
+                "periodes": [
+                    435,
+                    483,
+                    483
+                ],
+                "percuSurUnAn": 5750,
+                "perteSurUnAn": 5850
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 40000,
+                "activite": "services"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 1667,
+                "periodes": [
+                    750,
+                    833,
+                    833
+                ],
+                "percuSurUnAn": 9920,
+                "perteSurUnAn": 10080
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 40000,
+                "activite": "liberal"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2200,
+                "periodes": [
+                    990,
+                    1100,
+                    1100
+                ],
+                "percuSurUnAn": 13090,
+                "perteSurUnAn": 13310
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 40000,
+                "activite": "liberal_cipav"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2200,
+                "periodes": [
+                    990,
+                    1100,
+                    0
+                ],
+                "percuSurUnAn": 3150,
+                "perteSurUnAn": 23250
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 100000,
+                "activite": "vente"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 2417,
+                "periodes": [
+                    1088,
+                    1208,
+                    1208
+                ],
+                "percuSurUnAn": 14380,
+                "perteSurUnAn": 14620
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 100000,
+                "activite": "services"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 4167,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 26170
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 100000,
+                "activite": "liberal"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5500,
+                "periodes": [
+                    1802,
+                    2003,
+                    2003
+                ],
+                "percuSurUnAn": 23830,
+                "perteSurUnAn": 42170
+            }
+        },
+        {
+            "entree": {
+                "statut": "micro",
+                "revenu": 100000,
+                "activite": "liberal_cipav"
+            },
+            "attendu": {
+                "revenuHabituelParMois": 5500,
+                "periodes": [
+                    2475,
+                    2750,
+                    0
+                ],
+                "percuSurUnAn": 7870,
+                "perteSurUnAn": 58130
+            }
+        }
+    ]
+}
