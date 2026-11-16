@@ -6,5 +6,6 @@
   "scripts": { "test": "node --test" },
   "license": "MIT",
   "homepage": "https://perraudeau-courtage.fr/",
+  "repository": "github:PerraudeauCourtage/calculs-assurance-independants",
   "engines": { "node": ">=18" }
 }

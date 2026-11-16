@@ -6,7 +6,7 @@ Mis à jour le 15 novembre 2026 · paramètres 2026 · JavaScript sans dépendan
 
 - Simulateur Madelin : <https://perraudeau-courtage.fr/simulateur-deduction-madelin/>
 - Simulateur d'arrêt de travail : <https://perraudeau-courtage.fr/simulateur-arret-de-travail/>
-- Version lisible en ligne : <https://perraudeau-courtage.github.io/calculs-assurance-independants/>
+- Version lisible en ligne : <https://perraudeaucourtage.github.io/calculs-assurance-independants/>
 
 Les fonctions donnent les mêmes résultats que les simulateurs du site : les tests comparent plus de 250 cas fictifs avec le calcul du site.
 
@@ -93,4 +93,4 @@ Chaque janvier : nouveau PASS (`PASS`), nouveaux planchers et plafonds d'indemni
 
 ## Contact
 
-[Perraudeau Courtage](https://perraudeau-courtage.fr/), courtage en assurance (ORIAS : voir le site). Une erreur ou une caisse manquante : ouvrez une *issue* sur ce dépôt.
+[Perraudeau Courtage](https://perraudeau-courtage.fr/), courtage en assurance. Une erreur ou une caisse manquante : ouvrez une *issue* sur ce dépôt.
