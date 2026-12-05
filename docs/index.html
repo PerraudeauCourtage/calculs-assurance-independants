@@ -9,8 +9,8 @@ pre,code{background:#f3f4f6;border-radius:4px}pre{padding:.8rem;overflow:auto}co
 header{border-bottom:1px solid #d0d7de;margin-bottom:1rem;padding-bottom:.5rem}</style></head>
 <body><header><a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a> · <a href="https://github.com/PerraudeauCourtage/calculs-assurance-independants">code source</a></header>
 <main><h1>Calculs d&#39;assurance pour indépendants</h1>
-<p>Les formules de deux simulateurs de <a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a>, publiées en clair pour que chacun puisse les vérifier : la <strong>déduction Madelin 2026</strong> et les <strong>indemnités d&#39;arrêt de travail des indépendants, par caisse</strong>.</p>
-<p>Mis à jour le 15 novembre 2026 · paramètres 2026 · JavaScript sans dépendance · licence MIT.</p>
+<p>Les formules de simulateurs de <a href="https://perraudeau-courtage.fr/">Perraudeau Courtage</a>, publiées en clair pour que chacun puisse les vérifier : la <strong>déduction Madelin 2026</strong> et les <strong>indemnités d&#39;arrêt de travail des indépendants, par caisse</strong>.</p>
+<p>Mis à jour le 5 décembre 2026 · paramètres 2026 · JavaScript sans dépendance · licence MIT.</p>
 <ul>
 <li>Simulateur Madelin : <a href="https://perraudeau-courtage.fr/simulateur-deduction-madelin/">https://perraudeau-courtage.fr/simulateur-deduction-madelin/</a></li>
 <li>Simulateur d&#39;arrêt de travail : <a href="https://perraudeau-courtage.fr/simulateur-arret-de-travail/">https://perraudeau-courtage.fr/simulateur-arret-de-travail/</a></li>
@@ -122,6 +122,18 @@ indemnitesArret({ statut: &#39;micro&#39;, revenu: 30000, activite: &#39;service
 <li>Fiches des régimes obligatoires des travailleurs non salariés 2026, vérifiées en octobre 2026.</li>
 </ul>
 <p>Tous les paramètres sont dans <a href="src/parametres.js"><code>src/parametres.js</code></a>, avec leur source.</p>
+<h2>3. Prêt et assurance emprunteur</h2>
+<p>Formules de base, sans aucun tarif d&#39;assureur : mensualité, capital restant dû, coût de l&#39;assurance et économie d&#39;un changement de contrat (loi Lemoine, résiliation à tout moment).</p>
+<pre><code>mensualité = C × t / (1 − (1 + t)^−n)        t = taux annuel / 12, n = nombre de mois
+assurance sur capital initial : cotisation mensuelle = C × taux d&#39;assurance / 12 (constante)
+assurance sur capital restant dû : cotisation du mois k = CRD(k) × taux d&#39;assurance / 12 (dégressive)
+</code></pre>
+<pre><code class="language-js">const { mensualite, coutAssurance, economieChangement } = require(&#39;./index.js&#39;);
+mensualite(200000, 3.5, 240); // 1159.92
+coutAssurance({ capital: 200000, tauxPret: 3.5, mois: 240, tauxAssurance: 0.3 }); // 12000
+economieChangement({ capital: 200000, tauxPret: 3.5, mois: 240, a: { tauxAssurance: 0.36 }, b: { tauxAssurance: 0.1 } }); // ≈ 10400
+</code></pre>
+<p>Les taux d&#39;assurance de l&#39;exemple sont fictifs. Le calcul ignore la franchise, la quotité par assuré et les frais de dossier ; la cotisation réelle dépend du profil (âge, santé, profession) et du contrat.</p>
 <h2>Mise à jour annuelle</h2>
 <p>Chaque janvier : nouveau PASS (<code>PASS</code>), nouveaux planchers et plafonds d&#39;indemnités (<code>arret</code>), forfaits des caisses (<code>caisses</code>) et date <code>miseAJour</code>. Puis relancer les tests : ils comparent avec les simulateurs du site, qui doivent être mis à jour en même temps.</p>
 <h2>Contact</h2>
