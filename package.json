@@ -1,7 +1,7 @@
 {
   "name": "calculs-assurance-independants",
-  "version": "1.0.0",
-  "description": "Formules ouvertes : déduction Madelin 2026 et indemnités d'arrêt de travail des indépendants par caisse.",
+  "version": "1.1.0",
+  "description": "Formules ouvertes : prêt et assurance emprunteur, déduction Madelin 2026 et indemnités d'arrêt de travail des indépendants par caisse.",
   "main": "index.js",
   "scripts": { "test": "node --test" },
   "license": "MIT",

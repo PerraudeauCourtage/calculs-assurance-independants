@@ -1,8 +1,8 @@
 # Calculs d'assurance pour indépendants
 
-Les formules de deux simulateurs de [Perraudeau Courtage](https://perraudeau-courtage.fr/), publiées en clair pour que chacun puisse les vérifier : la **déduction Madelin 2026** et les **indemnités d'arrêt de travail des indépendants, par caisse**.
+Les formules de simulateurs de [Perraudeau Courtage](https://perraudeau-courtage.fr/), publiées en clair pour que chacun puisse les vérifier : la **déduction Madelin 2026** et les **indemnités d'arrêt de travail des indépendants, par caisse**.
 
-Mis à jour le 15 novembre 2026 · paramètres 2026 · JavaScript sans dépendance · licence MIT.
+Mis à jour le 5 décembre 2026 · paramètres 2026 · JavaScript sans dépendance · licence MIT.
 
 - Simulateur Madelin : <https://perraudeau-courtage.fr/simulateur-deduction-madelin/>
 - Simulateur d'arrêt de travail : <https://perraudeau-courtage.fr/simulateur-arret-de-travail/>
@@ -86,6 +86,25 @@ indemnitesArret({ statut: 'micro', revenu: 30000, activite: 'services' }); // re
 - Fiches des régimes obligatoires des travailleurs non salariés 2026, vérifiées en octobre 2026.
 
 Tous les paramètres sont dans [`src/parametres.js`](src/parametres.js), avec leur source.
+
+## 3. Prêt et assurance emprunteur
+
+Formules de base, sans aucun tarif d'assureur : mensualité, capital restant dû, coût de l'assurance et économie d'un changement de contrat (loi Lemoine, résiliation à tout moment).
+
+```
+mensualité = C × t / (1 − (1 + t)^−n)        t = taux annuel / 12, n = nombre de mois
+assurance sur capital initial : cotisation mensuelle = C × taux d'assurance / 12 (constante)
+assurance sur capital restant dû : cotisation du mois k = CRD(k) × taux d'assurance / 12 (dégressive)
+```
+
+```js
+const { mensualite, coutAssurance, economieChangement } = require('./index.js');
+mensualite(200000, 3.5, 240); // 1159.92
+coutAssurance({ capital: 200000, tauxPret: 3.5, mois: 240, tauxAssurance: 0.3 }); // 12000
+economieChangement({ capital: 200000, tauxPret: 3.5, mois: 240, a: { tauxAssurance: 0.36 }, b: { tauxAssurance: 0.1 } }); // ≈ 10400
+```
+
+Les taux d'assurance de l'exemple sont fictifs. Le calcul ignore la franchise, la quotité par assuré et les frais de dossier ; la cotisation réelle dépend du profil (âge, santé, profession) et du contrat.
 
 ## Mise à jour annuelle
 
